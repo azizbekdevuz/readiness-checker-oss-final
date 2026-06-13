@@ -1,3 +1,4 @@
+#!/usr/bin/env python3
 from __future__ import annotations
 
 import argparse
@@ -22,7 +23,6 @@ from repository_input import (
     resolve_repository_input,
 )
 
-#!/usr/bin/env python3
 """AI-Assisted Open-Source Repository Readiness Checker.
 
 OSS Final Project

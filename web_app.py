@@ -1,3 +1,4 @@
+#!/usr/bin/env python3
 from __future__ import annotations
 
 import re
@@ -17,7 +18,6 @@ from repository_readiness_checker import (
     run_analysis,
 )
 
-#!/usr/bin/env python3
 """Local web dashboard for the repository readiness checker.
 
 OSS Final Project — Azizbek (Student ID 22013143)
