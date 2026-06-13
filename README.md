@@ -131,7 +131,6 @@ ai_repository_readiness_checker/
 ├── tests/
 │   ├── conftest.py
 │   ├── test_repository_analysis.py
-│   ├── test_readme_analysis.py
 │   ├── test_hygiene_checks.py
 │   ├── test_ollama_fallback.py
 │   ├── test_git_url.py
