@@ -1,0 +1,140 @@
+{
+  "repo_path": "/mnt/data/ai_repository_readiness_checker/sample_repositories/complete_project",
+  "generated_at": "2026-06-13T19:28:00",
+  "score": 100,
+  "category": "Ready",
+  "checks": [
+    {
+      "group": "Files",
+      "name": "README.md exists and is not empty",
+      "passed": true,
+      "points": 20,
+      "max_points": 20,
+      "recommendation": ""
+    },
+    {
+      "group": "Files",
+      "name": "LICENSE exists and is not empty",
+      "passed": true,
+      "points": 8,
+      "max_points": 8,
+      "recommendation": ""
+    },
+    {
+      "group": "Files",
+      "name": ".gitignore exists and is not empty",
+      "passed": true,
+      "points": 5,
+      "max_points": 5,
+      "recommendation": ""
+    },
+    {
+      "group": "Files",
+      "name": "requirements.txt exists and is not empty",
+      "passed": true,
+      "points": 5,
+      "max_points": 5,
+      "recommendation": ""
+    },
+    {
+      "group": "Files",
+      "name": "CONTRIBUTING.md exists and is not empty",
+      "passed": true,
+      "points": 4,
+      "max_points": 4,
+      "recommendation": ""
+    },
+    {
+      "group": "Files",
+      "name": "Python source files exist",
+      "passed": true,
+      "points": 3,
+      "max_points": 3,
+      "recommendation": ""
+    },
+    {
+      "group": "README",
+      "name": "Project title",
+      "passed": true,
+      "points": 5,
+      "max_points": 5,
+      "recommendation": ""
+    },
+    {
+      "group": "README",
+      "name": "Purpose or description",
+      "passed": true,
+      "points": 10,
+      "max_points": 10,
+      "recommendation": ""
+    },
+    {
+      "group": "README",
+      "name": "Features",
+      "passed": true,
+      "points": 6,
+      "max_points": 6,
+      "recommendation": ""
+    },
+    {
+      "group": "README",
+      "name": "Installation",
+      "passed": true,
+      "points": 7,
+      "max_points": 7,
+      "recommendation": ""
+    },
+    {
+      "group": "README",
+      "name": "Usage",
+      "passed": true,
+      "points": 7,
+      "max_points": 7,
+      "recommendation": ""
+    },
+    {
+      "group": "README",
+      "name": "Requirements or dependencies",
+      "passed": true,
+      "points": 5,
+      "max_points": 5,
+      "recommendation": ""
+    },
+    {
+      "group": "README",
+      "name": "License information",
+      "passed": true,
+      "points": 5,
+      "max_points": 5,
+      "recommendation": ""
+    },
+    {
+      "group": "Usability",
+      "name": "Repository is not empty",
+      "passed": true,
+      "points": 4,
+      "max_points": 4,
+      "recommendation": ""
+    },
+    {
+      "group": "Usability",
+      "name": "At least three files are present",
+      "passed": true,
+      "points": 3,
+      "max_points": 3,
+      "recommendation": ""
+    },
+    {
+      "group": "Usability",
+      "name": "No required file is empty",
+      "passed": true,
+      "points": 3,
+      "max_points": 3,
+      "recommendation": ""
+    }
+  ],
+  "recommendations": [],
+  "readme_excerpt": "# Complete Sample Project\n\n## Purpose\nThis sample shows a small Python tool with enough documentation for users.\n\n## Features\n- Simple command-line execution\n- Clear input and output\n- Easy to modify\n\n## Installation\n```bash\npip install -r requirements.txt\n```\n\n## Usage\n```bash\npython app.py\n```\n\n## Requirements\nPython 3 is required. Dependencies are listed in requirements.txt.\n\n## License\nMIT License.\n",
+  "file_count": 6,
+  "python_file_count": 1
+}

@@ -1,0 +1,13 @@
+name: Test Repository Readiness Checker
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: pytest -v
+      - run: python repository_readiness_checker.py sample_repositories/complete_project --skip-ollama --output-dir ci_outputs

@@ -1,0 +1,154 @@
+{
+  "repo_path": "/mnt/data/ai_repository_readiness_checker/sample_repositories/poor_project",
+  "generated_at": "2026-06-13T19:28:05",
+  "score": 10,
+  "category": "Not Ready",
+  "checks": [
+    {
+      "group": "Files",
+      "name": "README.md exists and is not empty",
+      "passed": false,
+      "points": 0,
+      "max_points": 20,
+      "recommendation": "Add a README.md that explains the project clearly."
+    },
+    {
+      "group": "Files",
+      "name": "LICENSE exists and is not empty",
+      "passed": false,
+      "points": 0,
+      "max_points": 8,
+      "recommendation": "Add an open-source license such as MIT."
+    },
+    {
+      "group": "Files",
+      "name": ".gitignore exists and is not empty",
+      "passed": false,
+      "points": 0,
+      "max_points": 5,
+      "recommendation": "Add a .gitignore for temporary files and environments."
+    },
+    {
+      "group": "Files",
+      "name": "requirements.txt exists and is not empty",
+      "passed": false,
+      "points": 0,
+      "max_points": 5,
+      "recommendation": "Add requirements.txt if the project uses external Python packages."
+    },
+    {
+      "group": "Files",
+      "name": "CONTRIBUTING.md exists and is not empty",
+      "passed": false,
+      "points": 0,
+      "max_points": 4,
+      "recommendation": "Add basic contribution instructions."
+    },
+    {
+      "group": "Files",
+      "name": "Python source files exist",
+      "passed": true,
+      "points": 3,
+      "max_points": 3,
+      "recommendation": ""
+    },
+    {
+      "group": "README",
+      "name": "Project title",
+      "passed": false,
+      "points": 0,
+      "max_points": 5,
+      "recommendation": "Add a clear title at the top of README.md."
+    },
+    {
+      "group": "README",
+      "name": "Purpose or description",
+      "passed": false,
+      "points": 0,
+      "max_points": 10,
+      "recommendation": "Explain what the project does and why it exists."
+    },
+    {
+      "group": "README",
+      "name": "Features",
+      "passed": false,
+      "points": 0,
+      "max_points": 6,
+      "recommendation": "List the main features or capabilities."
+    },
+    {
+      "group": "README",
+      "name": "Installation",
+      "passed": false,
+      "points": 0,
+      "max_points": 7,
+      "recommendation": "Add setup or installation instructions."
+    },
+    {
+      "group": "README",
+      "name": "Usage",
+      "passed": false,
+      "points": 0,
+      "max_points": 7,
+      "recommendation": "Add command examples showing how to run the project."
+    },
+    {
+      "group": "README",
+      "name": "Requirements or dependencies",
+      "passed": false,
+      "points": 0,
+      "max_points": 5,
+      "recommendation": "Mention required tools or dependencies."
+    },
+    {
+      "group": "README",
+      "name": "License information",
+      "passed": false,
+      "points": 0,
+      "max_points": 5,
+      "recommendation": "Mention the license in README.md."
+    },
+    {
+      "group": "Usability",
+      "name": "Repository is not empty",
+      "passed": true,
+      "points": 4,
+      "max_points": 4,
+      "recommendation": ""
+    },
+    {
+      "group": "Usability",
+      "name": "At least three files are present",
+      "passed": false,
+      "points": 0,
+      "max_points": 3,
+      "recommendation": "A useful open-source repository normally needs more than one file."
+    },
+    {
+      "group": "Usability",
+      "name": "No required file is empty",
+      "passed": true,
+      "points": 3,
+      "max_points": 3,
+      "recommendation": ""
+    }
+  ],
+  "recommendations": [
+    "Add a README.md that explains the project clearly.",
+    "Add an open-source license such as MIT.",
+    "Add a .gitignore for temporary files and environments.",
+    "Add requirements.txt if the project uses external Python packages.",
+    "Add basic contribution instructions.",
+    "Add a clear title at the top of README.md.",
+    "Explain what the project does and why it exists.",
+    "List the main features or capabilities.",
+    "Add setup or installation instructions.",
+    "Add command examples showing how to run the project.",
+    "Mention required tools or dependencies.",
+    "Mention the license in README.md.",
+    "A useful open-source repository normally needs more than one file."
+  ],
+  "readme_excerpt": "",
+  "file_count": 1,
+  "python_file_count": 1
+}

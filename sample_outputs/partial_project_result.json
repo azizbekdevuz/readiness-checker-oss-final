@@ -1,0 +1,146 @@
+{
+  "repo_path": "/mnt/data/ai_repository_readiness_checker/sample_repositories/partial_project",
+  "generated_at": "2026-06-13T19:28:03",
+  "score": 68,
+  "category": "Needs Improvement",
+  "checks": [
+    {
+      "group": "Files",
+      "name": "README.md exists and is not empty",
+      "passed": true,
+      "points": 20,
+      "max_points": 20,
+      "recommendation": ""
+    },
+    {
+      "group": "Files",
+      "name": "LICENSE exists and is not empty",
+      "passed": false,
+      "points": 0,
+      "max_points": 8,
+      "recommendation": "Add an open-source license such as MIT."
+    },
+    {
+      "group": "Files",
+      "name": ".gitignore exists and is not empty",
+      "passed": true,
+      "points": 5,
+      "max_points": 5,
+      "recommendation": ""
+    },
+    {
+      "group": "Files",
+      "name": "requirements.txt exists and is not empty",
+      "passed": false,
+      "points": 0,
+      "max_points": 5,
+      "recommendation": "Add requirements.txt if the project uses external Python packages."
+    },
+    {
+      "group": "Files",
+      "name": "CONTRIBUTING.md exists and is not empty",
+      "passed": false,
+      "points": 0,
+      "max_points": 4,
+      "recommendation": "Add basic contribution instructions."
+    },
+    {
+      "group": "Files",
+      "name": "Python source files exist",
+      "passed": true,
+      "points": 3,
+      "max_points": 3,
+      "recommendation": ""
+    },
+    {
+      "group": "README",
+      "name": "Project title",
+      "passed": true,
+      "points": 5,
+      "max_points": 5,
+      "recommendation": ""
+    },
+    {
+      "group": "README",
+      "name": "Purpose or description",
+      "passed": false,
+      "points": 0,
+      "max_points": 10,
+      "recommendation": "Explain what the project does and why it exists."
+    },
+    {
+      "group": "README",
+      "name": "Features",
+      "passed": true,
+      "points": 6,
+      "max_points": 6,
+      "recommendation": ""
+    },
+    {
+      "group": "README",
+      "name": "Installation",
+      "passed": true,
+      "points": 7,
+      "max_points": 7,
+      "recommendation": ""
+    },
+    {
+      "group": "README",
+      "name": "Usage",
+      "passed": true,
+      "points": 7,
+      "max_points": 7,
+      "recommendation": ""
+    },
+    {
+      "group": "README",
+      "name": "Requirements or dependencies",
+      "passed": false,
+      "points": 0,
+      "max_points": 5,
+      "recommendation": "Mention required tools or dependencies."
+    },
+    {
+      "group": "README",
+      "name": "License information",
+      "passed": true,
+      "points": 5,
+      "max_points": 5,
+      "recommendation": ""
+    },
+    {
+      "group": "Usability",
+      "name": "Repository is not empty",
+      "passed": true,
+      "points": 4,
+      "max_points": 4,
+      "recommendation": ""
+    },
+    {
+      "group": "Usability",
+      "name": "At least three files are present",
+      "passed": true,
+      "points": 3,
+      "max_points": 3,
+      "recommendation": ""
+    },
+    {
+      "group": "Usability",
+      "name": "No required file is empty",
+      "passed": true,
+      "points": 3,
+      "max_points": 3,
+      "recommendation": ""
+    }
+  ],
+  "recommendations": [
+    "Add an open-source license such as MIT.",
+    "Add requirements.txt if the project uses external Python packages.",
+    "Add basic contribution instructions.",
+    "Explain what the project does and why it exists.",
+    "Mention required tools or dependencies."
+  ],
+  "readme_excerpt": "# Partial Sample Project\n\nThis project has some documentation but it is missing setup and license details.\n\n## Features\n- One script\n- Example output\n\n## Usage\nRun the script with Python.\n",
+  "file_count": 3,
+  "python_file_count": 1
+}

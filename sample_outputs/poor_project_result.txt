@@ -1,0 +1,38 @@
+AI-Assisted Open-Source Repository Readiness Checker
+Repository: /mnt/data/ai_repository_readiness_checker/sample_repositories/poor_project
+Generated: 2026-06-13T19:28:05
+Score: 10/100
+Category: Not Ready
+
+Checklist:
+[FAIL] README.md exists and is not empty (0/20 pts)
+[FAIL] LICENSE exists and is not empty (0/8 pts)
+[FAIL] .gitignore exists and is not empty (0/5 pts)
+[FAIL] requirements.txt exists and is not empty (0/5 pts)
+[FAIL] CONTRIBUTING.md exists and is not empty (0/4 pts)
+[PASS] Python source files exist (3/3 pts)
+[FAIL] Project title (0/5 pts)
+[FAIL] Purpose or description (0/10 pts)
+[FAIL] Features (0/6 pts)
+[FAIL] Installation (0/7 pts)
+[FAIL] Usage (0/7 pts)
+[FAIL] Requirements or dependencies (0/5 pts)
+[FAIL] License information (0/5 pts)
+[PASS] Repository is not empty (4/4 pts)
+[FAIL] At least three files are present (0/3 pts)
+[PASS] No required file is empty (3/3 pts)
+
+Recommendations:
+- Add a README.md that explains the project clearly.
+- Add an open-source license such as MIT.
+- Add a .gitignore for temporary files and environments.
+- Add requirements.txt if the project uses external Python packages.
+- Add basic contribution instructions.
+- Add a clear title at the top of README.md.
+- Explain what the project does and why it exists.
+- List the main features or capabilities.
+- Add setup or installation instructions.
+- Add command examples showing how to run the project.
+- Mention required tools or dependencies.
+- Mention the license in README.md.
+- A useful open-source repository normally needs more than one file.

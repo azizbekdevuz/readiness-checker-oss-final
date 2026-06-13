@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Repository Readiness Checker — {{ student_name }}</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+  <div class="page">
+    <header class="hero">
+      <p class="eyebrow">OSS Final Project · {{ student_name }} · ID {{ student_id }}</p>
+      <h1>AI-Assisted Open-Source Repository Readiness Checker</h1>
+      <p class="lead">
+        A command-line checker with an optional local web dashboard, developed by
+        <strong>{{ student_name }}</strong> (Student ID {{ student_id }}). Analyze a local folder
+        or public Git URL using the same deterministic scoring engine and optional Ollama review.
+      </p>
+    </header>
+
+    <main>
+      <section class="panel form-panel">
+        <h2>Run analysis</h2>
+        <form method="post" class="analysis-form">
+          <label for="repository_input">Repository path or public Git URL</label>
+          <input
+            id="repository_input"
+            name="repository_input"
+            type="text"
+            value="{{ repository_input }}"
+            placeholder="./sample_repositories/complete_project or https://github.com/example/project.git"
+            required
+          >
+
+          <div class="option-row">
+            <label class="checkbox-label">
+              <input type="checkbox" name="use_ollama" {% if use_ollama %}checked{% endif %}>
+              Use Ollama feedback
+            </label>
+          </div>
+
+          <label for="model">Ollama model</label>
+          <input id="model" name="model" type="text" value="{{ model }}">
+
+          <button type="submit" class="primary-button">Analyze repository</button>
+        </form>
+
+        {% if error %}
+        <div class="alert alert-error" role="alert">{{ error }}</div>
+        {% endif %}
+      </section>
+
+      {% if result %}
+      <section class="panel results-panel">
+        <div class="score-banner">
+          <div>
+            <p class="label">Repository</p>
+            <h2>{{ result.repository_name }}</h2>
+            <p class="meta">
+              Input type: <span class="tag">{{ result.input_type }}</span>
+              <span class="meta-value">{{ result.input_value }}</span>
+            </p>
+          </div>
+          <div class="score-card">
+            <p class="label">Baseline score</p>
+            <p class="score-value">{{ result.score }}<span>/100</span></p>
+            <p class="category">{{ result.category }}</p>
+          </div>
+        </div>
+
+        <div class="summary-grid">
+          <div class="summary-item pass">
+            <span class="summary-count">{{ result.counts.passed }}</span>
+            <span class="summary-label">Passed</span>
+          </div>
+          <div class="summary-item warn">
+            <span class="summary-count">{{ result.counts.warnings }}</span>
+            <span class="summary-label">Warnings</span>
+          </div>
+          <div class="summary-item fail">
+            <span class="summary-count">{{ result.counts.failed }}</span>
+            <span class="summary-label">Failed</span>
+          </div>
+        </div>
+
+        <p class="interpretation">{{ result.baseline_interpretation }}</p>
+
+        {% if downloads %}
+        <div class="downloads">
+          <span class="label">Generated reports</span>
+          <div class="download-links">
+            {% for label, href in downloads.items() %}
+            <a href="{{ href }}" target="_blank" rel="noopener">{{ label }}</a>
+            {% endfor %}
+          </div>
+        </div>
+        {% endif %}
+
+        <h3>Deterministic findings</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Status</th>
+                <th>Group</th>
+                <th>Check</th>
+                <th>Points</th>
+                <th>Evidence</th>
+                <th>Recommendation</th>
+              </tr>
+            </thead>
+            <tbody>
+              {% for check in result.checks %}
+              <tr>
+                <td><span class="status status-{{ check.status|lower }}">{{ check.status }}</span></td>
+                <td>{{ check.group }}</td>
+                <td>{{ check.name }}</td>
+                <td>{{ check.points }}/{{ check.max_points }}</td>
+                <td>{{ check.evidence }}</td>
+                <td>{{ check.recommendation or "No action required." }}</td>
+              </tr>
+              {% endfor %}
+            </tbody>
+          </table>
+        </div>
+
+        {% if result.recommendations %}
+        <h3>Recommendations</h3>
+        <ul class="recommendations">
+          {% for item in result.recommendations %}
+          <li>{{ item }}</li>
+          {% endfor %}
+        </ul>
+        {% else %}
+        <h3>Recommendations</h3>
+        <p>All configured baseline checks passed.</p>
+        {% endif %}
+
+        <h3>Optional Ollama feedback</h3>
+        <div class="feedback-box">
+          {% for line in feedback_lines %}
+          <p>{{ line }}</p>
+          {% endfor %}
+        </div>
+      </section>
+      {% endif %}
+    </main>
+
+    <footer>
+      <p>{{ project_author_line }} · OSS Final Project</p>
+      <p>Local demonstration only. Repository source code is never executed.</p>
+    </footer>
+  </div>
+</body>
+</html>

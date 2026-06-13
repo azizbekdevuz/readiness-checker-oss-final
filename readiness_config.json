@@ -1,0 +1,145 @@
+{
+  "thresholds": {
+    "ready": 80,
+    "needs_improvement": 50
+  },
+  "ignored_directories": [
+    ".git",
+    ".idea",
+    ".vscode",
+    ".venv",
+    "venv",
+    "env",
+    "__pycache__",
+    "node_modules",
+    "dist",
+    "build"
+  ],
+  "maximum_file_size_mb": 10,
+  "maximum_readme_characters_for_llm": 1800,
+  "required_file_checks": {
+    "README.md": {
+      "weight": 15,
+      "severity": "fail",
+      "recommendation": "Add a non-empty README.md that explains the project."
+    },
+    "LICENSE": {
+      "weight": 7,
+      "severity": "fail",
+      "recommendation": "Add an open-source license such as MIT."
+    },
+    ".gitignore": {
+      "weight": 5,
+      "severity": "warning",
+      "recommendation": "Add a .gitignore for generated files and local environments."
+    },
+    "requirements.txt": {
+      "weight": 5,
+      "severity": "warning",
+      "recommendation": "Add requirements.txt when external Python packages are used."
+    },
+    "CONTRIBUTING.md": {
+      "weight": 4,
+      "severity": "warning",
+      "recommendation": "Add basic contribution instructions."
+    }
+  },
+  "python_source_check": {
+    "weight": 4,
+    "severity": "fail"
+  },
+  "readme_checks": {
+    "Project title": {
+      "weight": 5,
+      "patterns": [
+        "(?m)^#\\s+\\S+"
+      ],
+      "recommendation": "Add a clear level-one title at the top of README.md."
+    },
+    "Purpose or description": {
+      "weight": 8,
+      "patterns": [
+        "(?i)\\bpurpose\\b",
+        "(?i)\\bdescription\\b",
+        "(?i)\\boverview\\b",
+        "(?i)\\bwhy this project\\b"
+      ],
+      "recommendation": "Explain what the project does and why it exists."
+    },
+    "Features": {
+      "weight": 5,
+      "patterns": [
+        "(?im)^#{1,6}\\s+.*features?",
+        "(?i)\\bcapabilities\\b"
+      ],
+      "recommendation": "Add a short section describing the main features."
+    },
+    "Installation": {
+      "weight": 5,
+      "patterns": [
+        "(?im)^#{1,6}\\s+.*installation",
+        "(?im)^#{1,6}\\s+.*setup",
+        "(?i)\\bpip install\\b"
+      ],
+      "recommendation": "Add installation or setup instructions."
+    },
+    "Usage": {
+      "weight": 5,
+      "patterns": [
+        "(?im)^#{1,6}\\s+.*usage",
+        "(?im)^#{1,6}\\s+.*how to run",
+        "(?i)\\bpython\\s+[\\w.-]+\\.py\\b"
+      ],
+      "recommendation": "Add commands showing how another user can run the project."
+    },
+    "Requirements or dependencies": {
+      "weight": 3,
+      "patterns": [
+        "(?im)^#{1,6}\\s+.*requirements?",
+        "(?im)^#{1,6}\\s+.*dependencies",
+        "(?i)\\btools and libraries\\b",
+        "(?i)\\brequirements\\.txt\\b"
+      ],
+      "recommendation": "Document the required Python version and dependencies."
+    },
+    "License information": {
+      "weight": 4,
+      "patterns": [
+        "(?im)^#{1,6}\\s+.*license",
+        "(?i)\\bMIT License\\b",
+        "(?i)\\blicensed under\\b"
+      ],
+      "recommendation": "Mention the repository license in README.md."
+    }
+  },
+  "hygiene_checks": {
+    "No exposed environment files": {
+      "weight": 6,
+      "severity": "fail"
+    },
+    "No committed cache artifacts": {
+      "weight": 4,
+      "severity": "warning"
+    },
+    "No committed virtual environment": {
+      "weight": 4,
+      "severity": "warning"
+    },
+    "No unusually large files": {
+      "weight": 3,
+      "severity": "warning"
+    },
+    "Tests are present": {
+      "weight": 4,
+      "severity": "warning"
+    },
+    "Continuous integration is configured": {
+      "weight": 2,
+      "severity": "warning"
+    },
+    "Issue or pull-request templates are present": {
+      "weight": 2,
+      "severity": "warning"
+    }
+  }
+}
